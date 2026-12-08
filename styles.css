@@ -9,6 +9,7 @@ a {
     color: #ffb1d8;
     text-decoration: none;
     margin: 0 15px;
+    font-size: 1.25rem;
 }
 
 a:hover {
@@ -19,12 +20,13 @@ h1 {
     font-size: 2.5rem;
 }
 
-h2 {
-    font-size: 1.5rem;
-}
+/*h2 {*/
+/*    font-size: 1.5rem;*/
+/*}*/
 
 p {
     font-size: 1rem;
+
 }
 
 .gallery {
