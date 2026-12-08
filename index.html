@@ -20,30 +20,38 @@
             font-size: 1.5rem;
         }
 
-        .gallery img {
-            width: auto;
-            max-width: 100%;
-            height: auto;
+        .gallery {
+            columns: 250px auto;
+            column-gap: 16px;
             margin: 0 auto;
-            border-radius: 10px;
+            max-width: 1200px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 16px;
+            break-inside: avoid;
             display: block;
         }
     </style>
 </head>
 <body>
-<header>
+<header class="site-header">
     <h1>Arika's Photos</h1>
+    <p class="subtitle">MODEL</p>
     <p>This is my beautiful Arika! You should totally hire her</p>
 </header>
 <main class="gallery">
-    <img src="Images/Arika1.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika3.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika6.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika2.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika4.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika5.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika7.jpg" alt="Arika" loading="lazy">
-    <img src="Images/Arika8.jpg" alt="Arika" loading="lazy">
+    <img src="Images/amore1.jpg" alt="Outdoor photo 1">
+    <img src="Images/amore2.jpg" alt="Outdoor photo 2">
+    <img src="Images/amore3.jpg" alt="Outdoor photo 3">
+    <img src="Images/amore4.jpg" alt="Birthday swimsuit photo 1">
+    <img src="Images/amore5.jpg" alt="Birthday swimsuit photo 2">
+    <img src="Images/amore6.jpg" alt="Birthday swimsuit photo 3">
+    <img src="Images/amore7.jpg" alt="Birthday dress photo 1">
+    <img src="Images/amore8.jpg" alt="Birthday dress photo 2">
 </main>
 </body>
 </html>
