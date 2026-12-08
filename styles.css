@@ -1,0 +1,30 @@
+body {
+    background-color: black;
+    color: hotpink;
+    font-family: Verdana, "Trebuchet MS", monospace;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+.gallery {
+    columns: 250px auto;
+    column-gap: 16px;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+    break-inside: avoid;
+    display: block;
+}
