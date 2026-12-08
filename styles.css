@@ -1,16 +1,24 @@
 body {
-    background-color: #000000FF;
-    color: #FF69B4FF;
+    background-color: #000000ff;
+    color: #ff69b4ff;
     font-family: Verdana, "Trebuchet MS", monospace;
     text-align: center;
+}
+
+a {
+    color: #ffb1d8;
 }
 
 h1 {
     font-size: 2.5rem;
 }
 
-p {
+h2 {
     font-size: 1.5rem;
+}
+
+p {
+    font-size: 1rem;
 }
 
 .gallery {
