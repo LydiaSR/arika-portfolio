@@ -27,4 +27,5 @@ p {
     margin-bottom: 16px;
     break-inside: avoid;
     display: block;
+    border-radius: 10px;
 }
